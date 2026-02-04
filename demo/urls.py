@@ -4,6 +4,8 @@ from . import views
 
 router = DefaultRouter()
 router.register(r'products', views.ProductViewSet, basename='product')
+router.register(r'admin-products', views.AdminProductViewSet, basename='admin-product')
+router.register(r'stats', views.ProductStatsViewSet, basename='stats')
 
 urlpatterns = [
     path('', views.ProductListView.as_view(), name='product_list'),
