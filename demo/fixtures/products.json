@@ -1,0 +1,767 @@
+[
+{
+  "model": "demo.product",
+  "pk": 1,
+  "fields": {
+    "seller_name": "Ivy Smith",
+    "seller_email": "ivy@example.com",
+    "item_name": "Vintage Jacket",
+    "description": "This is a great vintage jacket. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "619.58",
+    "category": "clothing",
+    "image": "",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.519Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 2,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "High-end Sony Xperia",
+    "description": "This is a great high-end sony xperia. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "923.66",
+    "category": "phones",
+    "image": "products/photo-1626427329308-a5dab712aea1.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 3,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "High-end Stand",
+    "description": "This is a great high-end stand. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "873.62",
+    "category": "accessories",
+    "image": "products/photo-1617975316514-69cd7e16c2a4.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 4,
+  "fields": {
+    "seller_name": "Frank Smith",
+    "seller_email": "frank@example.com",
+    "item_name": "Used Guitar",
+    "description": "This is a great used guitar. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1485.21",
+    "category": "others",
+    "image": "products/photo-1697196179502-c59ca6f2e947.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 5,
+  "fields": {
+    "seller_name": "Grace Smith",
+    "seller_email": "grace@example.com",
+    "item_name": "High-end Stand",
+    "description": "This is a great high-end stand. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1052.49",
+    "category": "accessories",
+    "image": "products/photo-1553556135-009e5858adce.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 6,
+  "fields": {
+    "seller_name": "David Smith",
+    "seller_email": "david@example.com",
+    "item_name": "Refurbished Desktop PC",
+    "description": "This is a great refurbished desktop pc. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1364.05",
+    "category": "computers",
+    "image": "",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 7,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Generic Bicycle",
+    "description": "This is a great generic bicycle. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "782.13",
+    "category": "others",
+    "image": "products/photo-1485965120184-e220f721d03e.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 8,
+  "fields": {
+    "seller_name": "Charlie Smith",
+    "seller_email": "charlie@example.com",
+    "item_name": "New Headphones",
+    "description": "This is a great new headphones. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "49.14",
+    "category": "electronics",
+    "image": "products/premium_photo-1679513691485-711d030f7e94.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 9,
+  "fields": {
+    "seller_name": "Henry Smith",
+    "seller_email": "henry@example.com",
+    "item_name": "New iMac",
+    "description": "This is a great new imac. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1891.47",
+    "category": "computers",
+    "image": "products/photo-1515248137880-45e105b710e0.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 10,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Budget Table",
+    "description": "This is a great budget table. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1879.24",
+    "category": "furniture",
+    "image": "products/premium_photo-1678824564323-a8f48c94611b.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 11,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Budget Desk",
+    "description": "This is a great budget desk. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1149.18",
+    "category": "furniture",
+    "image": "products/premium_photo-1711051475117-f3a4d3ff6778.jpeg",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 12,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "High-end Chair",
+    "description": "This is a great high-end chair. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "694.70",
+    "category": "furniture",
+    "image": "products/photo-1670946839270-cc4febd43b09.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 13,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Generic Book",
+    "description": "This is a great generic book. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1994.55",
+    "category": "others",
+    "image": "products/photo-1534289855405-ab820a118fc1.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 14,
+  "fields": {
+    "seller_name": "Bob Smith",
+    "seller_email": "bob@example.com",
+    "item_name": "Custom Pixel 8",
+    "description": "This is a great custom pixel 8. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1851.89",
+    "category": "phones",
+    "image": "products/photo-1697355360151-2866de32ad4d.jpeg",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 15,
+  "fields": {
+    "seller_name": "Ivy Smith",
+    "seller_email": "ivy@example.com",
+    "item_name": "High-end Jeans",
+    "description": "This is a great high-end jeans. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "405.11",
+    "category": "clothing",
+    "image": "products/premium_photo-1674828601362-afb73c907ebe.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 16,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Used Workstation",
+    "description": "This is a great used workstation. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "424.73",
+    "category": "computers",
+    "image": "products/premium_photo-1678564741870-d68a69925537.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 17,
+  "fields": {
+    "seller_name": "Bob Smith",
+    "seller_email": "bob@example.com",
+    "item_name": "Refurbished Mini PC",
+    "description": "This is a great refurbished mini pc. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "269.72",
+    "category": "computers",
+    "image": "products/photo-1758857087532-bfb607d416ee.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 18,
+  "fields": {
+    "seller_name": "Grace Smith",
+    "seller_email": "grace@example.com",
+    "item_name": "New Table",
+    "description": "This is a great new table. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1887.62",
+    "category": "furniture",
+    "image": "products/photo-1565791380713-1756b9a05343.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 19,
+  "fields": {
+    "seller_name": "Grace Smith",
+    "seller_email": "grace@example.com",
+    "item_name": "Generic Server",
+    "description": "This is a great generic server. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1742.56",
+    "category": "computers",
+    "image": "products/photo-1687300172792-68a13c4e149a.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 20,
+  "fields": {
+    "seller_name": "Ivy Smith",
+    "seller_email": "ivy@example.com",
+    "item_name": "Used Lamp",
+    "description": "This is a great used lamp. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "250.73",
+    "category": "furniture",
+    "image": "products/photo-1555488205-d5e67846cf40.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 21,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "Custom iPhone 15",
+    "description": "This is a great custom iphone 15. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "457.30",
+    "category": "phones",
+    "image": "products/photo-1704380895316-caa2e4d68a7e.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 22,
+  "fields": {
+    "seller_name": "Frank Smith",
+    "seller_email": "frank@example.com",
+    "item_name": "Budget Jacket",
+    "description": "This is a great budget jacket. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1850.99",
+    "category": "clothing",
+    "image": "products/photo-1591047139829-d91aecb6caea.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 23,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Custom Headphones",
+    "description": "This is a great custom headphones. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1955.99",
+    "category": "electronics",
+    "image": "products/photo-1505740420928-5e560c06d30e.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 24,
+  "fields": {
+    "seller_name": "Charlie Smith",
+    "seller_email": "charlie@example.com",
+    "item_name": "Refurbished MacBook Pro",
+    "description": "This is a great refurbished macbook pro. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "279.91",
+    "category": "laptops",
+    "image": "products/photo-1611186871348-b1ce696e52c9.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 25,
+  "fields": {
+    "seller_name": "Henry Smith",
+    "seller_email": "henry@example.com",
+    "item_name": "New Hat",
+    "description": "This is a great new hat. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "666.41",
+    "category": "clothing",
+    "image": "",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 26,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "Rare ThinkPad",
+    "description": "This is a great rare thinkpad. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "84.17",
+    "category": "laptops",
+    "image": "products/photo-1763162410742-1d0097cea556.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 27,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Refurbished Bookshelf",
+    "description": "This is a great refurbished bookshelf. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1339.72",
+    "category": "furniture",
+    "image": "products/photo-1521587760476-6c12a4b040da.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 28,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Generic T-Shirt",
+    "description": "This is a great generic t-shirt. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "475.03",
+    "category": "clothing",
+    "image": "products/photo-1527719327859-c6ce80353573.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 29,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Generic Tool Set",
+    "description": "This is a great generic tool set. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "944.83",
+    "category": "others",
+    "image": "products/oIpwxeeSPy1cnwYpqJ1w_Dufer_Collateral_test.jpg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 30,
+  "fields": {
+    "seller_name": "Bob Smith",
+    "seller_email": "bob@example.com",
+    "item_name": "High-end ThinkPad",
+    "description": "This is a great high-end thinkpad. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "487.27",
+    "category": "laptops",
+    "image": "products/photo-1743456056112-0739a6742135.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 31,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "Refurbished Tablet",
+    "description": "This is a great refurbished tablet. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "410.58",
+    "category": "electronics",
+    "image": "products/photo-1561154464-82e9adf32764.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 32,
+  "fields": {
+    "seller_name": "Frank Smith",
+    "seller_email": "frank@example.com",
+    "item_name": "Premium Camera",
+    "description": "This is a great premium camera. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1560.96",
+    "category": "electronics",
+    "image": "products/photo-1510127034890-ba27508e9f1c.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 33,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Premium Case",
+    "description": "This is a great premium case. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "947.25",
+    "category": "accessories",
+    "image": "products/photo-1758692892196-49ce509892a3.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 34,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Custom Workstation",
+    "description": "This is a great custom workstation. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1576.94",
+    "category": "computers",
+    "image": "products/photo-1701318134822-fcc7630206ed.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 35,
+  "fields": {
+    "seller_name": "Bob Smith",
+    "seller_email": "bob@example.com",
+    "item_name": "New Mini PC",
+    "description": "This is a great new mini pc. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1792.58",
+    "category": "computers",
+    "image": "products/photo-1605798286922-482b37219d6b.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 36,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Refurbished Server",
+    "description": "This is a great refurbished server. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "169.70",
+    "category": "computers",
+    "image": "products/photo-1695668548342-c0c1ad479aee.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 37,
+  "fields": {
+    "seller_name": "Henry Smith",
+    "seller_email": "henry@example.com",
+    "item_name": "Vintage Keyboard",
+    "description": "This is a great vintage keyboard. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1215.07",
+    "category": "accessories",
+    "image": "",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 38,
+  "fields": {
+    "seller_name": "Grace Smith",
+    "seller_email": "grace@example.com",
+    "item_name": "Budget Case",
+    "description": "This is a great budget case. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1396.92",
+    "category": "accessories",
+    "image": "products/photo-1535157412991-2ef801c1748b.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 39,
+  "fields": {
+    "seller_name": "Charlie Smith",
+    "seller_email": "charlie@example.com",
+    "item_name": "Vintage OnePlus",
+    "description": "This is a great vintage oneplus. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1109.97",
+    "category": "phones",
+    "image": "products/photo-1637190909375-85cd40d14161.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 40,
+  "fields": {
+    "seller_name": "Grace Smith",
+    "seller_email": "grace@example.com",
+    "item_name": "Vintage Galaxy S24",
+    "description": "This is a great vintage galaxy s24. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1408.10",
+    "category": "phones",
+    "image": "products/photo-1719069162732-93c2ef9edb1c.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 41,
+  "fields": {
+    "seller_name": "Charlie Smith",
+    "seller_email": "charlie@example.com",
+    "item_name": "Used Tool Set",
+    "description": "This is a great used tool set. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1897.10",
+    "category": "others",
+    "image": "products/photo-1615746360032-1ecf87f250fb_hzEfsJ4.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 42,
+  "fields": {
+    "seller_name": "Charlie Smith",
+    "seller_email": "charlie@example.com",
+    "item_name": "High-end Tool Set",
+    "description": "This is a great high-end tool set. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1017.79",
+    "category": "others",
+    "image": "products/photo-1615746360032-1ecf87f250fb.jpeg",
+    "is_approved": false,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 43,
+  "fields": {
+    "seller_name": "Eva Smith",
+    "seller_email": "eva@example.com",
+    "item_name": "Custom Sneakers",
+    "description": "This is a great custom sneakers. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "689.51",
+    "category": "clothing",
+    "image": "products/premium_photo-1682435561654-20d84cef00eb.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 44,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "Vintage Tool Set",
+    "description": "This is a great vintage tool set. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1782.19",
+    "category": "others",
+    "image": "products/photo-1581244250633-ebf0f5609f6f.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 45,
+  "fields": {
+    "seller_name": "Jack Smith",
+    "seller_email": "jack@example.com",
+    "item_name": "Generic T-Shirt",
+    "description": "This is a great generic t-shirt. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1580.13",
+    "category": "clothing",
+    "image": "products/premium_photo-1718913931807-4da5b5dd27fa.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 46,
+  "fields": {
+    "seller_name": "Alice Smith",
+    "seller_email": "alice@example.com",
+    "item_name": "Vintage T-Shirt",
+    "description": "This is a great vintage t-shirt. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1663.77",
+    "category": "clothing",
+    "image": "products/premium_photo-1673356302067-aac3b545a362.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 47,
+  "fields": {
+    "seller_name": "Ivy Smith",
+    "seller_email": "ivy@example.com",
+    "item_name": "Vintage Drone",
+    "description": "This is a great vintage drone. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1237.43",
+    "category": "electronics",
+    "image": "products/photo-1473968512647-3e447244af8f.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 48,
+  "fields": {
+    "seller_name": "Grace Smith",
+    "seller_email": "grace@example.com",
+    "item_name": "Generic Tool Set",
+    "description": "This is a great generic tool set. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "720.64",
+    "category": "others",
+    "image": "products/premium_photo-1677009834523-367c2e9b281c.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 49,
+  "fields": {
+    "seller_name": "Ivy Smith",
+    "seller_email": "ivy@example.com",
+    "item_name": "Premium Dell XPS",
+    "description": "This is a great premium dell xps. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "633.28",
+    "category": "laptops",
+    "image": "products/premium_photo-1681302427948-2fd0eca629b1.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 50,
+  "fields": {
+    "seller_name": "Ivy Smith",
+    "seller_email": "ivy@example.com",
+    "item_name": "Budget Painting",
+    "description": "This is a great budget painting. It is in excellent condition and works perfectly. Contact me for more details.",
+    "price": "1950.58",
+    "category": "others",
+    "image": "products/photo-1579965342575-16428a7c8881.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T08:33:47.520Z"
+  }
+},
+{
+  "model": "demo.product",
+  "pk": 51,
+  "fields": {
+    "seller_name": "John Smith",
+    "seller_email": "john@example.com",
+    "item_name": "Router",
+    "description": "Fine router in perfectly workign condition",
+    "price": "25.00",
+    "category": "accessories",
+    "image": "products/photo-1726033589589-c4628bbba368.jpeg",
+    "is_approved": true,
+    "created_at": "2026-02-04T09:00:49.857Z"
+  }
+}
+]

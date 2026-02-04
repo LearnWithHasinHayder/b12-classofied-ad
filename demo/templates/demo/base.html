@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Classified Ads{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer components {
+            .form-input-style {
+                @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white;
+            }
+            .form-file-input-style {
+                @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100;
+            }
+        }
+    </style>
+    <style>
+        body {
+            background-color: #f3f4f6;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+  </head>
+  <body class="flex flex-col min-h-screen text-gray-800">
+    <nav class="bg-gray-900 text-white sticky top-0 z-50 shadow-md">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+            <a class="text-xl font-bold tracking-wide flex items-center gap-2" href="{% url 'product_list' %}">
+                <i class="bi bi-shop"></i> Classifieds
+            </a>
+            
+            <!-- Mobile menu button (hidden for now, simplifying for this demo) -->
+            
+            <div class="flex items-center space-x-4">
+                <!-- <a class="hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium" href="{% url 'product_list' %}">Browse</a> -->
+                
+                <!-- Categories Dropdown -->
+                <div class="relative group">
+                    <button class="flex items-center gap-1 hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium focus:outline-none">
+                        Categories <i class="bi bi-chevron-down text-xs"></i>
+                    </button>
+                    <div class="absolute left-0 mt-0 w-48 bg-white text-gray-800 rounded-md shadow-lg hidden group-hover:block border border-gray-100 py-1 z-50">
+                        <a href="{% url 'product_list' %}" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">All Categories</a>
+                        <div class="border-t border-gray-100 my-1"></div>
+                        {% for code, name in categories %}
+                        <a href="{% url 'product_list' %}?category={{ code }}" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">{{ name }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <a class="bg-primary hover:bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors flex items-center gap-2 shadow-sm" href="{% url 'product_create' %}">
+                    <i class="bi bi-plus-lg"></i> Post Ad
+                </a>
+            </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        {% if messages %}
+            <div class="mb-6 space-y-2">
+            {% for message in messages %}
+                <div class="p-4 rounded-md shadow-sm border flex justify-between items-center 
+                    {% if message.tags == 'success' %}bg-green-50 border-green-200 text-green-700
+                    {% elif message.tags == 'error' %}bg-red-50 border-red-200 text-red-700
+                    {% else %}bg-blue-50 border-blue-200 text-blue-700{% endif %}" role="alert">
+                    <span>{{ message }}</span>
+                    <button onclick="this.parentElement.remove()" class="text-lg leading-none focus:outline-none">&times;</button>
+                </div>
+            {% endfor %}
+            </div>
+        {% endif %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 mt-auto">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2026 Classified Ads Demo. All rights reserved.</p>
+        </div>
+    </footer>
+  </body>
+</html>

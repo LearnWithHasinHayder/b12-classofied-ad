@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Classified Ads - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer components {
+            .form-input-style {
+                @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white;
+            }
+            .form-file-input-style {
+                @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent bg-white file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-blue-50 file:text-blue-700 hover:file:bg-blue-100;
+            }
+        }
+    </style>
+    <style>
+        body {
+            background-color: #f3f4f6;
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+  </head>
+  <body class="flex flex-col min-h-screen text-gray-800">
+    <nav class="bg-gray-900 text-white sticky top-0 z-50 shadow-md">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+            <a class="text-xl font-bold tracking-wide flex items-center gap-2" href="index.html">
+                <i class="bi bi-shop"></i> Classifieds
+            </a>
+            
+            <div class="flex items-center space-x-4">
+                <a class="hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium" href="index.html">Browse</a>
+                
+                <!-- Categories Dropdown -->
+                <div class="relative group">
+                    <button class="flex items-center gap-1 hover:text-primary transition-colors px-3 py-2 rounded-md text-sm font-medium focus:outline-none">
+                        Categories <i class="bi bi-chevron-down text-xs"></i>
+                    </button>
+                    <div class="absolute left-0 mt-0 w-48 bg-white text-gray-800 rounded-md shadow-lg hidden group-hover:block border border-gray-100 py-1 z-50">
+                        <a href="index.html" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">All Categories</a>
+                        <div class="border-t border-gray-100 my-1"></div>
+                        <a href="index.html?category=electronics" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">Electronics</a>
+                        <a href="index.html?category=furniture" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">Furniture</a>
+                        <a href="index.html?category=clothing" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">Clothing</a>
+                        <a href="index.html?category=books" class="block px-4 py-2 text-sm hover:bg-gray-50 hover:text-primary">Books</a>
+                    </div>
+                </div>
+
+                <a class="bg-primary hover:bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors flex items-center gap-2 shadow-sm" href="form.html">
+                    <i class="bi bi-plus-lg"></i> Post Ad
+                </a>
+            </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        <!-- Main Content -->
+        <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+            <h1 class="text-3xl font-light text-gray-800">Latest Listings</h1>
+            <div class="flex items-center gap-3 w-full md:w-auto">
+                <form action="index.html" class="flex w-full md:w-96">
+                    <input type="text" name="q" placeholder="Search ads..." class="w-full px-4 py-2 border border-gray-300 rounded-l-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                    <button type="button" class="bg-primary text-white px-4 py-2 rounded-r-md hover:bg-blue-600 transition-colors">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+                <button class="inline-flex items-center px-3 py-2 border border-gray-300 shadow-sm text-sm font-medium rounded text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary whitespace-nowrap">
+                    <i class="bi bi-code-slash mr-2"></i> API
+                </button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Product 1 -->
+            <a href="detail.html" class="group block">
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden flex flex-col transition-all duration-200 group-hover:-translate-y-1 group-hover:shadow-md border border-gray-100 h-full">
+                    <div class="relative">
+                        <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-400 group-hover:bg-gray-300 transition-colors">
+                            <i class="bi bi-laptop text-5xl"></i>
+                        </div>
+                        <span class="absolute top-2 right-2 bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded shadow-sm">Electronics</span>
+                    </div>
+                    
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h5 class="text-lg font-semibold text-gray-900 mb-1 truncate group-hover:text-primary transition-colors">MacBook Pro M3</h5>
+                        <p class="text-sm text-gray-500 mb-3 flex items-center gap-1">
+                            <i class="bi bi-person"></i> John Doe
+                        </p>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2 flex-grow">
+                            Barely used MacBook Pro M3, 16GB RAM, 512GB SSD. Comes with original box and charger.
+                        </p>
+                        <div class="mt-auto flex justify-between items-end border-t border-gray-100 pt-3">
+                            <span class="text-xl font-bold text-green-600">$1,499.00</span>
+                            <small class="text-gray-400 text-xs">Feb 04</small>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product 2 -->
+            <a href="detail.html" class="group block">
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden flex flex-col transition-all duration-200 group-hover:-translate-y-1 group-hover:shadow-md border border-gray-100 h-full">
+                    <div class="relative">
+                        <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-400 group-hover:bg-gray-300 transition-colors">
+                            <i class="bi bi-controller text-5xl"></i>
+                        </div>
+                        <span class="absolute top-2 right-2 bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded shadow-sm">Gaming</span>
+                    </div>
+                    
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h5 class="text-lg font-semibold text-gray-900 mb-1 truncate group-hover:text-primary transition-colors">PS5 DualSense Controller</h5>
+                        <p class="text-sm text-gray-500 mb-3 flex items-center gap-1">
+                            <i class="bi bi-person"></i> Alice Smith
+                        </p>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2 flex-grow">
+                            Brand new sealed PS5 controller in Midnight Black color.
+                        </p>
+                        <div class="mt-auto flex justify-between items-end border-t border-gray-100 pt-3">
+                            <span class="text-xl font-bold text-green-600">$55.00</span>
+                            <small class="text-gray-400 text-xs">Feb 03</small>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Product 3 -->
+            <a href="detail.html" class="group block">
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden flex flex-col transition-all duration-200 group-hover:-translate-y-1 group-hover:shadow-md border border-gray-100 h-full">
+                    <div class="relative">
+                        <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-400 group-hover:bg-gray-300 transition-colors">
+                            <i class="bi bi-bicycle text-5xl"></i>
+                        </div>
+                        <span class="absolute top-2 right-2 bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded shadow-sm">Sports</span>
+                    </div>
+                    
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h5 class="text-lg font-semibold text-gray-900 mb-1 truncate group-hover:text-primary transition-colors">Mountain Bike</h5>
+                        <p class="text-sm text-gray-500 mb-3 flex items-center gap-1">
+                            <i class="bi bi-person"></i> Mike Ross
+                        </p>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2 flex-grow">
+                            Trek mountain bike, 29 inch wheels, good condition. Needs new break pads.
+                        </p>
+                        <div class="mt-auto flex justify-between items-end border-t border-gray-100 pt-3">
+                            <span class="text-xl font-bold text-green-600">$350.00</span>
+                            <small class="text-gray-400 text-xs">Feb 02</small>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            
+             <!-- Product 4 -->
+            <a href="detail.html" class="group block">
+                <div class="bg-white rounded-lg shadow-sm overflow-hidden flex flex-col transition-all duration-200 group-hover:-translate-y-1 group-hover:shadow-md border border-gray-100 h-full">
+                    <div class="relative">
+                        <div class="w-full h-48 bg-gray-200 flex items-center justify-center text-gray-400 group-hover:bg-gray-300 transition-colors">
+                            <i class="bi bi-camera text-5xl"></i>
+                        </div>
+                        <span class="absolute top-2 right-2 bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded shadow-sm">Cameras</span>
+                    </div>
+                    
+                    <div class="p-4 flex flex-col flex-grow">
+                        <h5 class="text-lg font-semibold text-gray-900 mb-1 truncate group-hover:text-primary transition-colors">Canon EOS R50</h5>
+                        <p class="text-sm text-gray-500 mb-3 flex items-center gap-1">
+                            <i class="bi bi-person"></i> Sarah Lee
+                        </p>
+                        <p class="text-gray-600 text-sm mb-4 line-clamp-2 flex-grow">
+                            Compact mirrorless camera, great for beginners. Lens kit included.
+                        </p>
+                        <div class="mt-auto flex justify-between items-end border-t border-gray-100 pt-3">
+                            <span class="text-xl font-bold text-green-600">$600.00</span>
+                            <small class="text-gray-400 text-xs">Feb 01</small>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <nav aria-label="Page navigation" class="mt-12 flex justify-center">
+          <ul class="inline-flex items-center -space-x-px">
+            <li>
+              <span class="block px-3 py-2 ml-0 leading-tight text-gray-300 bg-white border border-gray-300 rounded-l-lg cursor-not-allowed">Previous</span>
+            </li>
+            <li><span class="block px-3 py-2 leading-tight text-white bg-primary border border-primary hover:bg-blue-600 hover:text-white">1</span></li>
+            <li><a class="block px-3 py-2 leading-tight text-gray-500 bg-white border border-gray-300 hover:bg-gray-100 hover:text-gray-700" href="#">2</a></li>
+            <li><a class="block px-3 py-2 leading-tight text-gray-500 bg-white border border-gray-300 hover:bg-gray-100 hover:text-gray-700" href="#">3</a></li>
+            <li>
+              <a class="block px-3 py-2 leading-tight text-gray-500 bg-white border border-gray-300 rounded-r-lg hover:bg-gray-100 hover:text-gray-700" href="#">Next</a>
+            </li>
+          </ul>
+        </nav>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 mt-auto">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2026 Classified Ads Demo. All rights reserved.</p>
+        </div>
+    </footer>
+  </body>
+</html>
