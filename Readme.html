@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Classified Ads - Student Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b',
+                        code: '#1e293b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            scroll-behavior: smooth;
+        }
+        h2 {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+        h3 {
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #334155;
+        }
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+            color: #475569;
+        }
+        code {
+            background-color: #f1f5f9;
+            color: #ef4444;
+            padding: 0.2rem 0.4rem;
+            border-radius: 0.25rem;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+        pre {
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            margin-bottom: 1.5rem;
+        }
+        pre code {
+            background-color: transparent;
+            color: inherit;
+            padding: 0;
+            font-size: 0.9rem;
+        }
+        .nav-link {
+            display: block;
+            padding: 0.5rem 1rem;
+            color: #475569;
+            transition: all 0.2s;
+            border-radius: 0.375rem;
+        }
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+    </style>
+  </head>
+  <body class="flex flex-col min-h-screen">
+    
+    <!-- Navbar -->
+    <nav class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+      <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+        <div class="flex items-center gap-2 text-xl font-bold tracking-wide">
+            <i class="bi bi-book-half text-blue-400"></i>
+            <span>Classified Ads <span class="text-gray-400 font-light text-sm">Student Guide</span></span>
+        </div>
+        <a href="index.html" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors">
+            View Prototype
+        </a>
+      </div>
+    </nav>
+
+    <div class="container mx-auto px-4 py-8 flex flex-col lg:flex-row gap-8">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="lg:w-1/4">
+            <div class="sticky top-24 bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h4 class="font-bold text-gray-900 mb-4 uppercase text-sm tracking-wider">Contents</h4>
+                <nav class="space-y-1">
+                    <a href="#introduction" class="nav-link"><i class="bi bi-info-circle mr-2"></i> Introduction</a>
+                    <a href="#features" class="nav-link"><i class="bi bi-stars mr-2"></i> Key Features</a>
+                    <a href="#setup" class="nav-link"><i class="bi bi-terminal mr-2"></i> Setup & Commands</a>
+                    <a href="#structure" class="nav-link"><i class="bi bi-folder mr-2"></i> Project Structure</a>
+                    <a href="#code-highlights" class="nav-link"><i class="bi bi-code-square mr-2"></i> Code Highlights</a>
+                    <a href="#api" class="nav-link"><i class="bi bi-hdd-network mr-2"></i> REST API</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lg:w-3/4 bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+            
+            <!-- Header -->
+            <div class="mb-8 border-b border-gray-100 pb-8">
+                <h1 class="text-4xl font-extrabold text-slate-900 mb-4">Classified Ads Platform</h1>
+                <p class="text-xl text-slate-500 font-light">
+                    A Django 5 project demonstrating modern web development practices, including class-based views, secure file uploads, admin workflow, and a REST API with DRF.
+                </p>
+                <div class="flex gap-2 mt-4">
+                    <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Django 5</span>
+                    <span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">DRF</span>
+                    <span class="bg-sky-100 text-sky-800 text-xs font-semibold px-2.5 py-0.5 rounded">Tailwind CSS</span>
+                </div>
+            </div>
+
+            <section id="introduction">
+                <h2>Introduction</h2>
+                <p>
+                    This project is a simplified "Craigslist" or "Facebook Marketplace" clone. It allows anyone to post an advertisement for an item they want to sell. However, to prevent spam, all ads must be <strong>approved by an administrator</strong> before they appear on the main site.
+                </p>
+                <p>
+                    It serves as a perfect classroom example for understanding the relationship between Models, Views, Templates, and APIs in a Django application.
+                </p>
+            </section>
+
+            <section id="features">
+                <h2>Key Features</h2>
+                <ul class="list-disc pl-5 space-y-2 text-gray-600 mb-4">
+                    <li><strong>Public Submission:</strong> No login required to post an ad.</li>
+                    <li><strong>Admin Approval Workflow:</strong> Items are saved as <code>is_approved=False</code> by default. Admins must approve them via the Django Admin Panel.</li>
+                    <li><strong>Search & Filter:</strong> Users can search by keywords and filter by category.</li>
+                    <li><strong>Image Uploads:</strong> support for user-uploaded product images.</li>
+                    <li><strong>REST API:</strong> A JSON API endpoint powered by Django Rest Framework (DRF) for mobile app integration.</li>
+                    <li><strong>Modern UI:</strong> Styled with Tailwind CSS for a responsive, clean look.</li>
+                </ul>
+            </section>
+
+            <section id="setup">
+                <h2>Setup & Commands</h2>
+                <p>We use <code>uv</code> as our package manager (a fast replacement for pip). Make sure you have python installed.</p>
+
+                <h3>1. Run the Server</h3>
+                <pre><code>uv run python manage.py runserver</code></pre>
+                
+                <h3>2. Database Migrations</h3>
+                <p>If you modify <code>models.py</code>, you must run:</p>
+                <pre><code>uv run python manage.py makemigrations
+uv run python manage.py migrate</code></pre>
+
+                <h3>3. Create Admin User</h3>
+                <p>To access <code>/admin/</code> and approve posts:</p>
+                <pre><code>uv run python manage.py createsuperuser</code></pre>
+
+                <h3>4. Run Tests</h3>
+                <pre><code>uv run python manage.py test</code></pre>
+            </section>
+
+            <section id="structure">
+                <h2>Project Structure</h2>
+                <div class="bg-slate-50 p-4 rounded-md border border-slate-200">
+                    <ul class="font-mono text-sm space-y-1">
+                        <li><i class="bi bi-folder-fill text-blue-500"></i> config/ <span class="text-gray-400">// Project settings & root URLs</span></li>
+                        <li>
+                            <i class="bi bi-folder-fill text-blue-500"></i> demo/ <span class="text-gray-400">// The main app</span>
+                            <ul class="pl-6 mt-1 space-y-1 border-l-2 border-slate-200 ml-1">
+                                <li><i class="bi bi-file-earmark-code"></i> models.py <span class="text-gray-500">// Database schema (Product)</span></li>
+                                <li><i class="bi bi-file-earmark-code"></i> views.py <span class="text-gray-500">// Logic (List, Create, Detail, API)</span></li>
+                                <li><i class="bi bi-file-earmark-code"></i> forms.py <span class="text-gray-500">// HTML Form definition</span></li>
+                                <li><i class="bi bi-file-earmark-code"></i> serializers.py <span class="text-gray-500">// JSON conversion for API</span></li>
+                                <li><i class="bi bi-file-earmark-code"></i> urls.py <span class="text-gray-500">// App-specific routes</span></li>
+                                <li><i class="bi bi-folder-fill text-yellow-500"></i> templates/ <span class="text-gray-500">// HTML files (Tailwind)</span></li>
+                            </ul>
+                        </li>
+                        <li><i class="bi bi-folder-fill text-blue-500"></i> media/ <span class="text-gray-400">// User uploaded images</span></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="code-highlights">
+                <h2>Code Highlights</h2>
+                
+                <h3>The Product Model</h3>
+                <p>Located in <code>demo/models.py</code>. Note the <code>is_approved</code> field defaulting to False.</p>
+                <pre><code>class Product(models.Model):
+    # ... fields ...
+    category = models.CharField(..., choices=Category.choices)
+    image = models.ImageField(upload_to='products/', ...)
+    is_approved = models.BooleanField(default=False) # Critical for workflow!</code></pre>
+
+                <h3>Class-Based Views</h3>
+                <p>Located in <code>demo/views.py</code>. We use Django's generic views for rapid development.</p>
+                <pre><code>class ProductListView(ListView):
+    def get_queryset(self):
+        # Only show approved items!
+        return Product.objects.filter(is_approved=True).order_by('-id')</code></pre>
+            </section>
+
+            <section id="api">
+                <h2>REST API (Django Rest Framework)</h2>
+                <p>We configured a modern API at <code>/api/products/</code>.</p>
+                
+                <h3>Serializer</h3>
+                <p>Converts our Python Database objects into JSON.</p>
+                <pre><code># demo/serializers.py
+class ProductSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Product
+        fields = ['id', 'item_name', 'price', ...]</code></pre>
+
+                <h3>ViewSet</h3>
+                <p>Handles GET requests automatically with filtering capabilities.</p>
+                <pre><code># demo/views.py
+class ProductViewSet(viewsets.ReadOnlyModelViewSet):
+    serializer_class = ProductSerializer
+    # Supports /api/products/?category=electronics&q=macbook</code></pre>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4 text-lg font-semibold text-white">Classified Ads Demo</p>
+            <p>Built for educational purposes to demonstrate Django 5 & DRF.</p>
+        </div>
+    </footer>
+
+  </body>
+</html>
